@@ -1,17 +1,13 @@
-<div align="center">
-
-# Dhenzel Cruz
+# Dhenzel Rain Cruz
 
 Web & Web App Developer | AI-Assisted Development | Agentic Coding
 
 Philippines, Laguna
 
-</div>
-
-Third-year BSIT student passionate about web development, AI-assisted development, and agentic coding. Currently learning programming fundamentals and exploring full-stack development through hands-on projects.
+I'm a third-year BS Information Technology student interested in building websites and web applications. I'm currently learning programming fundamentals and full-stack development while exploring AI-assisted development and agentic coding. I enjoy building practical, user-friendly applications and improving my skills through hands-on projects.
 
 - Currently working on **Websites and web application projects**
-- Learning **Programming fundamentals, full-stack development, and agentic coding**
+- Learning **rogramming fundamentals, full-stack development, and agentic coding**
 - Open to **Learning opportunities and collaborative projects**
 
 ## Stack
@@ -20,7 +16,7 @@ Third-year BSIT student passionate about web development, AI-assisted developmen
 
 ## Elsewhere
 
-[Email](mailto:dhenzelraincruz23%40gmail.com) · [LinkedIn](https://linkedin.com/in/cruz-dhenzel-rain-p-173b60412)
+[Website](https://example.com) · [Email](mailto:dhenzelraincruz23%40gmail.com) · [LinkedIn](https://linkedin.com/in/cruz-dhenzel-rain-p-173b60412)
 
 ## GitHub
 
