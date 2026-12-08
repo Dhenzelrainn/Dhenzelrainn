@@ -20,6 +20,6 @@ I'm a third-year BS Information Technology student interested in building websit
 
 ## GitHub
 
-![stats](https://github-readme-stats.vercel.app/api?username=Dhenzelrainn&theme=dark&hide_border=true)
-![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhenzelrainn&theme=dark&hide_border=true&layout=compact)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhenzelrainn&show_icons=true&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhenzelrainn&layout=compact&theme=github_dark&hide_border=true)
 ![streak](https://streak-stats.demolab.com/?user=Dhenzelrainn&theme=dark&hide_border=true)
